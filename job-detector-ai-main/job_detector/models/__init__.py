@@ -1,1 +1,0 @@
-"""Validated Gemini response contracts."""
